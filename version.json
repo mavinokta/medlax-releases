@@ -1,13 +1,13 @@
 {
-  "version": "0.0.23",
-  "build_time": "16.12.2026 16:24",
+  "version": "0.0.24",
+  "build_time": "21.12.2026 12:11",
   "min_required_version": "0.0.1",
-  "download_url": "https://github.com/mavinokta/medlax-releases/releases/download/v0.0.23/medlax.exe",
-  "sha256": "78fdb48718ff2909a88a20e39f2f99891241204a9076ec71d61a8d06f604894a",
-  "signature": "5810f99a592f742ecf41dee01fa0dd5603421faf362f79ab2822fd7a104a1c50373b5b448fccb85c27ce6a363dfb3eadabe3236dc18b26ccc44ee0f4e5e06a00",
+  "download_url": "https://github.com/mavinokta/medlax-releases/releases/download/v0.0.24/medlax.exe",
+  "sha256": "a1bbe1e2f8e8fb30a3ba912388ab9e4c11b65919a5f9abfc5726af6c3c53428b",
+  "signature": "e09c57f475ea15ace9ab3399e709ea42cea533534c21d8035487908da47285eb2edc02527ba34580f47dd468e448b13a506c914d84c5c84c60b5679546608a02",
   "mandatory": false,
   "changelog": [
-    "Medlax v0.0.23 resmi sürüm güncellemesi.",
+    "Medlax v0.0.24 resmi sürüm güncellemesi.",
     "Performans, güvenlik ve kararlılık iyileştirmeleri."
   ]
 }
